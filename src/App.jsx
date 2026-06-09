@@ -1,12 +1,12 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
-import Layout from './components/Layout';
-import Home from './pages/Home';
-import Login from './pages/Login';
-import BirthRegistration from './pages/BirthRegistration';
-import AntenatalRegistration from './pages/AntenatalRegistration';
-import Records from './pages/Records';
-import About from './pages/About';
-import Contact from './pages/Contact';
+import Layout from './Components/Layout';
+import Home from './Pages/Home';
+import Login from './Pages/Login';
+import BirthRegistration from './Pages/BirthRegistration';
+import AntenatalRegistration from './Pages/AntenatalRegistration';
+import Records from './Pages/Records';
+import About from './Pages/About';
+import Contact from './Pages/Contact';
 import './App.css';
 
 function App() {
